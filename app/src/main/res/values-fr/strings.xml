@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Z-CORE LAB</string>
+    <string name="tab_recorder">Enregistreur</string>
+    <string name="tab_files">Fichiers</string>
+    <string name="tab_stream">Direct FR</string>
+    <string name="tab_sync">Sync Drive</string>
+    <string name="tab_macros">Macros Termux</string>
+    <string name="tab_ai">Studio IA</string>
+    <string name="drive_sync_notification_channel">Synchronisation Google Drive</string>
+    <string name="drive_not_authorized">Autorisation Google Drive requise</string>
+    <string name="drive_sync_in_progress">Synchronisation Google Drive en cours</string>
+    <string name="ai_mode_audio_label">Audio IA</string>
+    <string name="ai_mode_vision_label">IA22 Vision</string>
+    <string name="ai_mode_forensic_label">Forensic 0-Dep</string>
+    <string name="ai_open_html5_module">Ouvrir Module HTML5</string>
+    <string name="zcore_title">Z-CORE LABORATOIRE</string>
+    <string name="zcore_subtitle">ZERO TRUST - 100% LOCAL</string>
+    <string name="zcore_no_firebase">PAS DE FIREBASE</string>
+    <string name="zcore_btn_start">1. DÉMARRER CAPTURE</string>
+    <string name="zcore_btn_stop">2. ARRÊTER &amp; AUDITER SHA-256</string>
+    <string name="zcore_console_title">JOURNAL D\'AUDIT</string>
+    <string name="zcore_vault_title">COFFRE DES PREUVES SCELLÉES</string>
+    <string name="zcore_permission_needed">Autorisation microphone requise pour démarrer la capture locale.</string>
+</resources>

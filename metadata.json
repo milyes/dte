@@ -1,0 +1,8 @@
+{
+  "name": "Z-CORE LAB",
+  "description": "Z-CORE LABORATOIRE — 100% local Zero-Trust audio capture and SHA-256 integrity audit vault. No Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
